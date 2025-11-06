@@ -1,0 +1,45 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Alice Johnson",
+      "email": "alice.johnson@example.com",
+      "password": "alice123",
+      "age": 28,
+      "city": "New York",
+      "todos": []
+    },
+    {
+      "id": "2",
+      "name": "Bob Smith",
+      "email": "bob.smith@example.com",
+      "password": "bob123",
+      "age": 34,
+      "city": "Los Angeles"
+    },
+    {
+      "id": "3",
+      "name": "Charlie Brown",
+      "email": "charlie.brown@example.com",
+      "password": "charlie123",
+      "age": 25,
+      "city": "Chicago"
+    },
+    {
+      "id": "4",
+      "name": "Diana Prince",
+      "email": "diana.prince@example.com",
+      "password": "diana123",
+      "age": 30,
+      "city": "Miami"
+    },
+    {
+      "id": "5",
+      "name": "Ethan Hunt",
+      "email": "ethan.hunt@example.com",
+      "password": "ethan123",
+      "age": 40,
+      "city": "San Francisco"
+    }
+  ]
+}
